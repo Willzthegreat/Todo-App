@@ -4,7 +4,7 @@ from .form import TodoForm
 from .models import Todo
 
 def homepage(request):
-    return render(request, "todo/home.html", {})
+    return render(request, "todo/index.html", {})
 
 
 def task_creation(request):
