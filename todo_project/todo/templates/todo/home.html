@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+      {% load static %}
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Todo App Home Page</title>
+
+      <!-- Tailwind CSS -->
+      {% load tailwind_tags %}
+      {% tailwind_css %} 
+
+      <!-- Your custom CSS -->
+      <link href="{% static 'src/input.css' %}" rel="stylesheet">
+  </head>
+  <body>
+    
+    <div class="bg-blue-600 py-4 text-center">
+      <h1 class="text-3xl md:text-5xl font-black text-white">Welcome To the Home Page.</h1>
+    </div>
+
+    <div class="flex justify-center items-center min-h-screen md:gap-46 gap-10 ">
+      <a href="{% url 'task_creation' %}" class="text-blue-600  border border-blue-600 py-3 px-6 rounded-sm hover:bg-blue-600 hover:text-white">  Create Todo List</a>
+      <a href="{% url 'todoList' %}" class="text-blue-600  border border-blue-600 py-3 px-6 rounded-sm hover:bg-blue-600 hover:text-white">View Todo List</a>
+    </div>
+    
+
+ 
+  </body>
+</html>
